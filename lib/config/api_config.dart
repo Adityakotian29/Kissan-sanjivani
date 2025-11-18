@@ -1,10 +1,10 @@
 class ApiConfig {
   // OpenAI ChatGPT API Configuration
-    // NOTE: Do NOT commit real API keys. Use environment variables instead.
-    // Replace at runtime with a secret manager or env var.
-    static const String openaiApiKey = '';
-    static const String openaiApiUrl = 'https://api.openai.com/v1/chat/completions';
-    static const String modelName = 'gpt-3.5-turbo';
+  // NOTE: Do NOT commit real API keys. Use environment variables instead.
+  // Replace at runtime with a secret manager or env var.
+  static const String openaiApiKey = '';
+  static const String openaiApiUrl = 'https://api.openai.com/v1/chat/completions';
+  static const String modelName = 'gpt-3.5-turbo';
 
   // API Settings
   static const double temperature = 0.7;
